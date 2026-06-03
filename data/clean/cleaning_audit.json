@@ -1,0 +1,15 @@
+{
+  "input_rows": 15,
+  "steps": [
+    "normalized_column_names",
+    "normalized_field_formats",
+    "deduplicated_by_customer_id",
+    "removed_invalid_rows"
+  ],
+  "duplicates_removed": 3,
+  "rows_dropped_invalid": 4,
+  "revenue_imputed_with_median": 2,
+  "phone_still_missing": 1,
+  "missing_values_after_cleaning": 1,
+  "output_rows": 8
+}

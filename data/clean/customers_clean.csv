@@ -1,0 +1,9 @@
+customer_id,full_name,email,phone,signup_date,status,monthly_revenue
+C001,Alice Johnson,alice.johnson@email.com,5551234567,2024-01-15,active,1250.5
+C002,Bob Smith,bob@email.com,5552345678,2024-02-20,active,890.0
+C004,David Brown,david.brown@email.com,5554567890,2024-04-01,active,2100.0
+C006,Frank Miller,frank@email.com,5556789012,2024-10-05,active,1450.75
+C009,Ivy Green,ivy.green@email.com,5559012345,2024-07-01,active,1750.0
+C012,Liam Gray,liam@email.com,5551230000,2024-10-01,active,600.0
+C011,Kate Black,kate@email.com,5550123456,2024-09-30,active,1350.625
+C007,Grace Hall,grace@email.com,,2024-06-15,active,1350.625

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "row_count": 8,
+  "errors": [],
+  "warnings": [
+    "1 row(s) without phone (optional field)"
+  ]
+}
